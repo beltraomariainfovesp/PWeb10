@@ -1,0 +1,42 @@
+    body{
+        font-family: "Anton", sans-serif;
+        margin: 0;
+        background-color: #8064bd;
+        text-align: center;
+    }
+
+    nav{
+        background-color: #280c64;
+        padding: 25px;
+    }
+
+    nav a{
+        text-decoration: none;
+        color: rgb(239, 233, 245);
+        margin-right: 10px;
+        background-color: #47278b;
+        padding: 15px;
+        border-radius: 50px;
+        font-size: 10px;
+    }
+
+    nav a:hover{
+        background-color: #2e0586;
+        color: #2e1663;
+    }
+
+    .caixa{
+        background-color: rgba(31, 10, 80, 0.7);
+        margin: 20px;
+        padding: 20px;
+        color: #ffff;
+        border-radius: 100px;
+        box-shadow: 2px 2px 4px rgba(21, 5, 58, 0.7) ;
+    }
+
+    button{
+        background-color: #2e0586;
+        color: white;
+        border-radius: 30px;
+        cursor: pointer;
+    }
